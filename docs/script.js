@@ -1,0 +1,5 @@
+const header=document.querySelector('[data-header]');const button=document.querySelector('.menu');const nav=document.querySelector('nav');document.querySelector('[data-year]').textContent=new Date().getFullYear();
+const headerState=()=>header.classList.toggle('scrolled',scrollY>24);headerState();addEventListener('scroll',headerState,{passive:true});
+button.addEventListener('click',()=>{const open=button.getAttribute('aria-expanded')==='true';button.setAttribute('aria-expanded',String(!open));nav.classList.toggle('open',!open);document.body.style.overflow=open?'':'hidden'});
+nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{button.setAttribute('aria-expanded','false');nav.classList.remove('open');document.body.style.overflow=''}));
+const items=document.querySelectorAll('.reveal');if(location.hash||matchMedia('(prefers-reduced-motion: reduce)').matches){items.forEach(el=>el.classList.add('visible'))}else{const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.1});items.forEach(el=>observer.observe(el))}
