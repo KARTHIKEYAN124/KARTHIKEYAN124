@@ -1,11 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1020,50:273C75,100:4F6BFF&text=Karthikeyan%20Sathyamurthi&fontColor=F5F7FF&fontSize=42&fontAlignY=38&desc=Backend%20Engineer%20%C2%B7%20AI%20Builder%20%C2%B7%20Cloud%20Explorer&descAlignY=59&animation=fadeIn" alt="Karthikeyan Sathyamurthi banner" />
-</div>
-
-<div align="center">
-  <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=6C8CFF&center=true&vCenter=true&width=760&lines=Engineering+resilient+backends+and+intelligent+systems;Building+RAG%2C+vector+search%2C+and+human-in-the-loop+AI;Turning+complex+requirements+into+maintainable+software;Shipping+with+Java%2C+Python%2C+TypeScript%2C+and+cloud" alt="Typing introduction" />
-  </a>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1020,50:273C75,100:4F6BFF&text=Karthikeyan%20Sathyamurthi&fontColor=F5F7FF&fontSize=42&fontAlignY=38&desc=Backend%20Engineering%20%C2%B7%20Applied%20AI%20%C2%B7%20Robotics&descAlignY=59" alt="Karthikeyan Sathyamurthi | Backend Engineering, Applied AI, and Robotics" />
 </div>
 
 <p align="center">
@@ -15,29 +9,27 @@
   <a href="https://github.com/KARTHIKEYAN124?tab=repositories"><img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
 </p>
 
----
+## About
 
-## `whoami`
+I’m a software engineer and M.Sc. Software Engineering student based in Potsdam, Germany. I build backend services and applied AI systems, and I contribute to ROS 2 platform engineering for open-source robotics.
 
-```typescript
-const karthikeyan = {
-  location: "Potsdam, Germany",
-  role: "Software Engineer | Backend & AI Engineering",
-  education: "M.Sc. Software Engineering @ UE Potsdam (2026 - 2028)",
-  core: ["Java", "Python", "TypeScript", "SQL"],
-  building: ["Backend systems", "RAG pipelines", "AI workflows", "Cloud platforms"],
-  values: ["Explicit architecture", "Grounded automation", "Security", "Useful software"],
-  currentlyLearning: ["Distributed systems", "Agentic AI", "German 🇩🇪"]
-};
-```
-
-I am a software engineering master's student and hands-on backend developer who builds production-oriented systems across **Java/Spring Boot**, **Python/FastAPI**, **Next.js/TypeScript**, data infrastructure, and applied AI.
-
-My work spans REST API design, database optimization, secure multi-tenant platforms, retrieval-augmented generation, semantic search, vector databases, LLM and vision integrations, Dockerized services, and automated delivery. I enjoy the part where a messy real-world requirement becomes a system that is clear, testable, secure, and genuinely useful.
-
-> **Current direction:** backend and AI engineering roles where distributed systems, cloud infrastructure, and responsible automation meet.
+My work includes REST APIs, multi-tenant applications, retrieval-augmented generation and vector search, as well as robotics interface testing and reproducible releases.
 
 ## Experience
+
+### Robotics Software Engineer – ROS 2 & Platform Engineering
+**Internship · OpenAMRobot 2.0 Leads Team**
+
+- Develop and maintain software for an open-source dual-arm autonomous mobile robot platform, focusing on ROS 2 interfaces, system reliability, and cross-repository integration.
+- Implemented GitHub Actions CI/CD pipelines for ROS 2 Jazzy, covering interface validation, schema verification, compatibility checks, and regression testing.
+- Validated ROS 2 navigation message interoperability across **Fast DDS** and **Cyclone DDS**.
+- Built reproducible release workflows with commit-pinned dependencies, automated source packaging, and SHA-256 integrity verification.
+- Implemented containerized integration tests covering **11 navigation message types** and compatibility with downstream C++ applications.
+- Verified Digital Twin release reproducibility through independent builds, byte-level artifact comparison, and software dependency validation.
+- Contributed to CI/CD security hardening, robotics system documentation, URDF model integration, and operator interface telemetry specifications.
+- Authored **14 public pull requests**, of which **10 merged**, and reviewed **14 additional pull requests** as a member of the OpenAMRobot 2.0 Leads Team.
+
+**Technologies** — ROS 2 Jazzy, C++, GitHub Actions, Docker, Linux, Fast DDS, Cyclone DDS, micro-ROS, URDF, JSON, YAML, CI/CD, software testing, and release engineering.
 
 ### Programming Intern · TechReza Ltd
 `Bengaluru, India` · `Dec 2023 - Mar 2024`
@@ -55,7 +47,7 @@ My work spans REST API design, database optimization, secure multi-tenant platfo
 - Created dashboards and structured reports for data-driven decisions.
 - Communicated analytical findings in a stakeholder-friendly format.
 
-## Featured builds
+## Featured Projects
 
 <table>
   <tr>
@@ -103,10 +95,11 @@ My work spans REST API design, database optimization, secure multi-tenant platfo
 
 </details>
 
-## Engineering toolkit
+## Engineering Toolkit
 
 ### Languages
 
+![C++](https://img.shields.io/badge/C%2B%2B-111827?style=flat-square&logo=cplusplus&logoColor=00599C)
 ![Java](https://img.shields.io/badge/Java-111827?style=flat-square&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-111827?style=flat-square&logo=python&logoColor=3776AB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-111827?style=flat-square&logo=typescript&logoColor=3178C6)
@@ -135,7 +128,11 @@ My work spans REST API design, database optimization, secure multi-tenant platfo
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-111827?style=flat-square&logo=githubactions&logoColor=2088FF)
 ![Vercel](https://img.shields.io/badge/Vercel-111827?style=flat-square&logo=vercel&logoColor=white)
 
-## Education, certifications, and languages
+### Robotics and release engineering
+
+ROS 2 Jazzy, Fast DDS, Cyclone DDS, micro-ROS, URDF, Linux, JSON, YAML, integration testing, and reproducible releases.
+
+## Education, Certifications, and Languages
 
 <table>
   <tr>
@@ -158,27 +155,5 @@ My work spans REST API design, database optimization, secure multi-tenant platfo
     </td>
   </tr>
 </table>
-
-## GitHub signal
-
-<div align="center">
-  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KARTHIKEYAN124&theme=github_dark" alt="Karthikeyan's GitHub profile summary" />
-</div>
-
-<div align="center">
-  <img width="58%" src="https://streak-stats.demolab.com?user=KARTHIKEYAN124&theme=transparent&hide_border=true&ring=6C8CFF&fire=6C8CFF&currStreakLabel=6C8CFF" alt="Karthikeyan's GitHub contribution streak" />
-</div>
-
----
-
-<div align="center">
-  <h3>Let’s build something dependable.</h3>
-  <p>I am interested in backend engineering, applied AI, cloud systems, DevOps automation, and thoughtful open-source collaboration.</p>
-  <a href="mailto:mahikarthik10@gmail.com">Email</a>
-  ·
-  <a href="https://www.linkedin.com/in/karthikeyan-s-40b769217">LinkedIn</a>
-  ·
-  <a href="https://karthikeyan124.github.io/KARTHIKEYAN124/">Portfolio</a>
-</div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:4F6BFF,100:0B1020" alt="Footer" />
