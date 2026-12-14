@@ -12,7 +12,7 @@ Explore [citation-based search](https://github.com/KARTHIKEYAN124/KnowVera), [ag
 
 <a href="#experience"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/terminal.svg"><img width="100%" src="assets/terminal-light.svg" alt="Potsdam, Germany · Java, Python, TypeScript and C++ · Robotics intern and software engineering master’s student"></picture></a>
 
-<a href="#github-analytics"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats.svg"><img width="100%" src="assets/stats-light.svg" alt="40 public repositories, 42 authored pull requests, 22 merged, 38 reviewed, 11 issues"></picture></a>
+<a href="#github-analytics"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats.svg"><img width="100%" src="assets/stats-light.svg" alt="40 public repositories, 46 authored pull requests, 26 merged, 50 reviewed, 14 issues"></picture></a>
 
 ## Featured projects
 
@@ -158,9 +158,9 @@ My CV reports about 30% better processing efficiency at TechReza, 10,000+ record
 
 ## GitHub analytics
 
-Snapshot updated 2026-12-13 12:30 UTC · 3 followers · 0 stars · 0 forks · 0 releases across public repositories, including forks.
+Snapshot updated 2026-12-14 22:59 UTC · 3 followers · 0 stars · 0 forks · 0 releases across public repositories, including forks.
 
-<a href="https://github.com/KARTHIKEYAN124?tab=overview"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/calendar.svg"><img width="100%" src="assets/calendar-light.svg" alt="90 active days across 52 weeks"></picture></a>
+<a href="https://github.com/KARTHIKEYAN124?tab=overview"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/calendar.svg"><img width="100%" src="assets/calendar-light.svg" alt="91 active days across 52 weeks"></picture></a>
 
 Each column covers seven consecutive days. The skyline sums GitHub intensity levels, which may include anonymized activity. Reviewed PRs count distinct other-authored threads.
 
@@ -177,13 +177,13 @@ GitHub language bytes include forks and notebooks. They measure code composition
 
 Public threads by last update. Dates may reflect other participants’ activity.
 
-- 2026-12-13 · PR · [openamr-platform-sw #242](https://github.com/openAMRobot/openamr-platform-sw/pull/242)
-- 2026-12-13 · Reviewed PR · [openamrobot-manifest #30](https://github.com/openAMRobot/openamrobot-manifest/pull/30)
-- 2026-12-13 · Reviewed PR · [openamrobot-docs #136](https://github.com/openAMRobot/openamrobot-docs/pull/136)
-- 2026-12-13 · Reviewed PR · [openamrobot-docs #135](https://github.com/openAMRobot/openamrobot-docs/pull/135)
-- 2026-12-13 · Reviewed PR · [openamrobot-docs #134](https://github.com/openAMRobot/openamrobot-docs/pull/134)
+- 2026-12-14 · Reviewed PR · [openamrobot-docs #139](https://github.com/openAMRobot/openamrobot-docs/pull/139)
+- 2026-12-14 · Reviewed PR · [.github #117](https://github.com/openAMRobot/.github/pull/117)
+- 2026-12-14 · Reviewed PR · [openamrobot-docs #140](https://github.com/openAMRobot/openamrobot-docs/pull/140)
+- 2026-12-14 · Reviewed PR · [openamrobot-docs #135](https://github.com/openAMRobot/openamrobot-docs/pull/135)
+- 2026-12-14 · Issue · [openamr-platform-sw #244](https://github.com/openAMRobot/openamr-platform-sw/issues/244)
 
-Recent pushes · [openamrobot-release](https://github.com/KARTHIKEYAN124/openamrobot-release) · [CanGuard](https://github.com/KARTHIKEYAN124/CanGuard) · [offline-riddle-library](https://github.com/KARTHIKEYAN124/offline-riddle-library)
+Recent pushes · [openamrobot-interfaces](https://github.com/KARTHIKEYAN124/openamrobot-interfaces) · [openamrobot-release](https://github.com/KARTHIKEYAN124/openamrobot-release) · [CanGuard](https://github.com/KARTHIKEYAN124/CanGuard)
 
 ## Project library
 
