@@ -3,9 +3,9 @@
 
 <table><tr><th width="20%"><a href="https://karthikeyan124.github.io/KARTHIKEYAN124/"><strong>Portfolio ↗</strong></a></th><th width="20%"><a href="https://www.linkedin.com/in/karthikeyan-s-40b769217/"><strong>LinkedIn ↗</strong></a></th><th width="20%"><a href="#selected-projects"><strong>Projects</strong></a></th><th width="20%"><a href="#experience"><strong>Experience</strong></a></th><th width="20%"><a href="#education--languages"><strong>Education</strong></a></th></tr></table>
 
-I build Java and Python services and develop tools for testing AI agents. At BotShare.ai, I integrate ROS 2 software for OpenAMRobot and test whether its components work together across releases.
+I’m a software engineering master’s student in Potsdam. At **BotShare.ai**, I test how ROS 2 components work together across OpenAMRobot releases. My projects focus on backend performance and reliable AI applications.
 
-> **Potsdam, Germany** · Available for **working student roles (up to 20 h/week)** and **master’s thesis projects** with companies in Germany.
+> **Open to opportunities in Germany** · Working student (up to 20 hours/week) or an industry master’s thesis.
 
 ## Selected projects
 
@@ -16,11 +16,11 @@ I build Java and Python services and develop tools for testing AI agents. At Bot
 
 ### [AgentGuard](https://github.com/KARTHIKEYAN124/AgentGuard)
 
-**Can we ship the next agent version?** I built a CI/CD check that compares quality, latency and estimated cost across agent versions.
+I built a CI/CD check that blocks releases when an AI agent misses quality, latency or cost targets.
 
 `Python`  `FastAPI`  `React`  `Docker`
 
-<a href="https://agentguard-production-2392.up.railway.app/"><strong>Explore the demo ↗</strong></a> &nbsp; · &nbsp; <a href="https://github.com/KARTHIKEYAN124/AgentGuard"><strong>View code ↗</strong></a>
+<a href="https://github.com/KARTHIKEYAN124/AgentGuard#run-locally"><strong>Run locally ↗</strong></a> &nbsp; · &nbsp; <a href="https://github.com/KARTHIKEYAN124/AgentGuard"><strong>View code ↗</strong></a>
 
 <details>
 <summary><strong>See how a release gets blocked</strong></summary>
@@ -43,7 +43,7 @@ I build Java and Python services and develop tools for testing AI agents. At Bot
 
 ### [ThreadOpt AI](https://github.com/KARTHIKEYAN124/threadopt-ai)
 
-**What happens when short tasks queue behind long ones?** I built a Java thread pool with a live dashboard to compare scheduling strategies.
+I built a Java thread pool and a live dashboard to compare how scheduling policies affect throughput and wait times.
 
 `Java 21`  `Spring Boot`  `scikit-learn`  `TypeScript`
 
@@ -70,7 +70,7 @@ The queue increases the priority of waiting tasks over time so long jobs still g
 
 ### [Knowvera](https://github.com/KARTHIKEYAN124/KnowVera)
 
-**Where did the answer come from?** I built a document workspace that lets readers check AI-generated answers against the original pages.
+I built a document search workspace that links AI-generated answers to the pages they cite.
 
 `Next.js`  `TypeScript`  `Supabase`  `pgvector`  `Gemini`
 
@@ -116,4 +116,4 @@ March 2026 – expected February 2028
 
 English (fluent) · German (A1, currently learning)
 
-[Back to top](#top) · [More projects](https://karthikeyan124.github.io/KARTHIKEYAN124/#work) · [Connect on LinkedIn](https://www.linkedin.com/in/karthikeyan-s-40b769217/)
+[Repository guide](https://github.com/KARTHIKEYAN124/KARTHIKEYAN124/blob/main/PROFILE.md) · [Back to top](#top) · [More projects](https://karthikeyan124.github.io/KARTHIKEYAN124/#work) · [Connect on LinkedIn](https://www.linkedin.com/in/karthikeyan-s-40b769217/)
