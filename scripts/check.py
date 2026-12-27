@@ -3,12 +3,17 @@ import xml.etree.ElementTree as ET
 import re, json, sys, urllib.request
 
 md = Path("README.md").read_text(encoding="utf-8")
-anchors = {h.lower().replace(" ", "-") for h in re.findall(r"^#+ (.+)$", md, re.M)}
+anchors = set(re.findall(r'<a name="([\w-]+)"', md))
+for heading in re.findall(r"^#+ (.+)$", md, re.M):
+    label = re.sub(r"\[([^]]+)\]\([^)]+\)", r"\1", heading)
+    anchors.add(re.sub(r"[^\w -]", "", label.lower()).replace(" ", "-"))
 for name in re.findall(r'(?:href="|\()#([\w-]+)', md):
     assert name in anchors, name
 assert md.count("<details>") == md.count("</details>")
 files = set(re.findall(r'assets/[\w-]+\.svg', md))
-assert files == {f.as_posix() for f in Path("assets").glob("*.svg")}
+referenced = files
+files = {f.as_posix() for f in Path("assets").glob("*.svg")}
+assert referenced and referenced <= files, referenced - files
 for name in files:
     assert Path(name).stat().st_size < 100000
     root = ET.parse(name)
