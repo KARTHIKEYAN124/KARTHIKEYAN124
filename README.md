@@ -1,21 +1,26 @@
-# Karthikeyan Sathyamurthi
+<a name="top"></a>
+<a href="https://karthikeyan124.github.io/KARTHIKEYAN124/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero.svg"><img width="100%" src="assets/hero-light.svg" alt="Karthikeyan Sathyamurthi · Software Engineer · Applied AI, Backend and Robotics"></picture></a>
 
-**Software Engineer · Backend Systems, Applied AI & Robotics**  
-Potsdam, Germany · [Interactive portfolio](https://karthikeyan124.github.io/KARTHIKEYAN124/) · [LinkedIn](https://www.linkedin.com/in/karthikeyan-s-40b769217/)
+<table><tr><th width="20%"><a href="https://karthikeyan124.github.io/KARTHIKEYAN124/"><strong>Portfolio ↗</strong></a></th><th width="20%"><a href="https://www.linkedin.com/in/karthikeyan-s-40b769217/"><strong>LinkedIn ↗</strong></a></th><th width="20%"><a href="#selected-projects"><strong>Projects</strong></a></th><th width="20%"><a href="#experience"><strong>Experience</strong></a></th><th width="20%"><a href="#education--languages"><strong>Education</strong></a></th></tr></table>
 
 I build Java and Python services and develop tools for testing AI agents. At BotShare.ai, I integrate ROS 2 software for OpenAMRobot and test whether its components work together across releases.
 
-**Open to working student roles (up to 20 hours/week) and master’s thesis projects with companies in Germany.**
-
-[AI evaluation](#agentguard) · [Java concurrency](#threadopt-ai) · [Document AI](#knowvera) · [Robotics experience](#experience) · [Education](#education--languages)
+> **Potsdam, Germany** · Available for **working student roles (up to 20 h/week)** and **master’s thesis projects** with companies in Germany.
 
 ## Selected projects
 
-### AgentGuard
+<table>
+<tr><td width="100%">
+
+`01 / AI EVALUATION`
+
+### [AgentGuard](https://github.com/KARTHIKEYAN124/AgentGuard)
 
 **Can we ship the next agent version?** I built a CI/CD check that compares quality, latency and estimated cost across agent versions.
 
-[Explore the demo](https://agentguard-production-2392.up.railway.app/) · [View code](https://github.com/KARTHIKEYAN124/AgentGuard) · Python, FastAPI, React, Docker
+`Python`  `FastAPI`  `React`  `Docker`
+
+<a href="https://agentguard-production-2392.up.railway.app/"><strong>Explore the demo ↗</strong></a> &nbsp; · &nbsp; <a href="https://github.com/KARTHIKEYAN124/AgentGuard"><strong>View code ↗</strong></a>
 
 <details>
 <summary><strong>See how a release gets blocked</strong></summary>
@@ -28,11 +33,21 @@ I build Java and Python services and develop tools for testing AI agents. At Bot
 
 </details>
 
-### ThreadOpt AI
+</td></tr>
+</table>
+
+<table>
+<tr><td width="100%">
+
+`02 / JAVA CONCURRENCY`
+
+### [ThreadOpt AI](https://github.com/KARTHIKEYAN124/threadopt-ai)
 
 **What happens when short tasks queue behind long ones?** I built a Java thread pool with a live dashboard to compare scheduling strategies.
 
-[Run locally](https://github.com/KARTHIKEYAN124/threadopt-ai#run-locally) · [View code](https://github.com/KARTHIKEYAN124/threadopt-ai) · Java 21, Spring Boot, scikit-learn, TypeScript
+`Java 21`  `Spring Boot`  `scikit-learn`  `TypeScript`
+
+<a href="https://github.com/KARTHIKEYAN124/threadopt-ai#run-locally"><strong>Run locally ↗</strong></a> &nbsp; · &nbsp; <a href="https://github.com/KARTHIKEYAN124/threadopt-ai"><strong>View code ↗</strong></a>
 
 <details>
 <summary><strong>Try a scheduling experiment</strong></summary>
@@ -45,11 +60,21 @@ The queue increases the priority of waiting tasks over time so long jobs still g
 
 </details>
 
-### Knowvera
+</td></tr>
+</table>
+
+<table>
+<tr><td width="100%">
+
+`03 / DOCUMENT AI`
+
+### [Knowvera](https://github.com/KARTHIKEYAN124/KnowVera)
 
 **Where did the answer come from?** I built a document workspace that lets readers check AI-generated answers against the original pages.
 
-[Try the app](https://knowvera-seven.vercel.app/) · [View code](https://github.com/KARTHIKEYAN124/KnowVera) · Next.js, TypeScript, Supabase, pgvector, Gemini
+`Next.js`  `TypeScript`  `Supabase`  `pgvector`  `Gemini`
+
+<a href="https://knowvera-seven.vercel.app/"><strong>Try the app ↗</strong></a> &nbsp; · &nbsp; <a href="https://github.com/KARTHIKEYAN124/KnowVera"><strong>View code ↗</strong></a>
 
 <details>
 <summary><strong>Follow a PDF from upload to citation</strong></summary>
@@ -61,6 +86,9 @@ The queue increases the priority of waiting tasks over time so long jobs still g
 [Explore document workflows](https://github.com/KARTHIKEYAN124/KnowVera#implemented-workflows)
 
 </details>
+
+</td></tr>
+</table>
 
 ## Experience
 
@@ -88,4 +116,4 @@ March 2026 – expected February 2028
 
 English (fluent) · German (A1, currently learning)
 
-[Back to top](#karthikeyan-sathyamurthi) · [More projects](https://karthikeyan124.github.io/KARTHIKEYAN124/#work) · [Connect on LinkedIn](https://www.linkedin.com/in/karthikeyan-s-40b769217/)
+[Back to top](#top) · [More projects](https://karthikeyan124.github.io/KARTHIKEYAN124/#work) · [Connect on LinkedIn](https://www.linkedin.com/in/karthikeyan-s-40b769217/)
