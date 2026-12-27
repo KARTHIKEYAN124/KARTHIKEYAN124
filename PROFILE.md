@@ -1,19 +1,42 @@
-﻿# Maintaining the GitHub overview
+# Profile repository guide
 
-The existing Pages site in docs stays separate. The original profile is preserved in commit 225cd0f. The audit found no pinned repositories through GitHub GraphQL. The profile replaces remote header and badge generators with local SVGs and keeps the original project and education coverage. No resume, personal photo or direct contact fields were added.
+[GitHub profile](README.md) · [Portfolio](https://karthikeyan124.github.io/KARTHIKEYAN124/) · [Workflow runs](https://github.com/KARTHIKEYAN124/KARTHIKEYAN124/actions/workflows/profile.yml)
 
-Use Node 24, Python 3 and an authenticated GitHub CLI. From the repository root run these commands.
+## Where to make changes
 
-1. Edit scripts/catalog.mjs for projects, demos, technologies and source links. Edit scripts/build.mjs for career content, availability and section structure. Update scripts/art.mjs for the terminal status, graphics and animation.
-2. Run `node scripts/sync.mjs` to refresh public data. Run `node scripts/build.mjs` to regenerate the README and assets offline.
-3. Run `python3 scripts/check.py --links`. Review the diff before committing. For a rendered preview use `gh api markdown -F text=@README.md -f mode=gfm -f context=KARTHIKEYAN124/KARTHIKEYAN124` or the GitHub branch view.
+| File | Purpose |
+| --- | --- |
+| [README.md](README.md) | Edit the profile, availability, project cards and experience directly. |
+| [docs/](docs/) | Source for the separate GitHub Pages portfolio. |
+| [scripts/art.mjs](scripts/art.mjs) | Layout and colors for light and dark SVGs. |
+| [scripts/catalog.mjs](scripts/catalog.mjs) | Project data used by the artwork generator. |
+| [snapshot.json](snapshot.json) | Public GitHub activity collected by the refresh job. |
 
-## Data
+## Check a change locally
 
-The public GitHub REST API supplies owned repositories including forks, languages, published releases, authored issues and pull requests, and other-authored PRs reviewed. Recent activity dates are resource updates. Search pagination fails closed at the 1,000-result limit. The calendar reads the public GitHub contribution page for two years and displays 364 days. Its levels are ordinal and may include anonymized activity. The profile repository is excluded from recent pushes. An unchanged snapshot retains its previous timestamp. A profile push alone does not count as a new snapshot.
+Use Node.js 24 and Python 3 from the repository root. The offline checks use the committed snapshot and require no credentials.
 
-After merge the Profile workflow verifies generated output on pull requests, checks demos on Sundays and on manual runs, and refreshes daily or on manual dispatch from main. Only the refresh job has contents write access. It commits changed output as github-actions[bot] using a normal fast-forward push. Branch protection must permit that push. Failures leave the tracked snapshot available. Check the failed Actions step for rate limits, calendar markup changes, invalid links or branch protection. Never place tokens in generated files.
+```sh
+node scripts/build.mjs
+python3 scripts/check.py
+git diff --stat
+```
 
-## Evidence and limits
+The build regenerates artwork and leaves the README untouched. The checker verifies internal navigation, referenced images, SVG safety and repository links. Preview the README on GitHub in both themes and expand each project before merging a layout change.
 
-Experience, education and benchmarks come from the supplied CV and brief. Project descriptions also use public repository documentation. Architecture diagrams summarize concepts. They do not model employer systems. The GitHub-native controls are links and disclosure elements. The existing external portfolio remains unchanged and has no dedicated live terminal or interactive graph route. The three demo destinations were reachable during review. AgentGuard's listed Railway deployment returned 404 and was omitted. LinkedIn returned 999 to automated requests and is retained as the owner-supplied profile URL. The weekly checker validates GitHub links against the snapshot and tests live portfolio and demo availability. GitHub clients may show static frames or cache older images. Native text and alt text preserve the main content.
+Run `python3 scripts/check.py --links` to check external portfolio and demo availability. LinkedIn is excluded from automated requests.
+
+## Refresh public data
+
+The [Profile workflow](.github/workflows/profile.yml) checks pull requests and runs daily at 05:27 UTC. It verifies reproducible output before refreshing data on main. Scheduled Sunday runs also check external links.
+
+To refresh manually, run the workflow on main or use an authenticated GitHub CLI locally.
+
+```sh
+node scripts/sync.mjs
+node scripts/build.mjs
+python3 scripts/check.py
+git diff --stat
+```
+
+If verification fails, inspect the first failing step. Rebuild stale artwork locally, check broken links against their destinations, and review GitHub API limits if data collection fails. Keep credentials out of the snapshot and generated files.
